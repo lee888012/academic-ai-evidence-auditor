@@ -20,7 +20,7 @@ Only the DOI identifier is sent to the metadata services. Titles, author lists, 
 
 ## Requirements
 
-- Python 3.11 or newer. Local test execution has been completed on Python 3.14.11. The configured 3.11–3.15 CI matrix is not evidence that each version passed; consult the GitHub Actions results for verified versions. Python 3.9 reached end of life on 2025-10-31 and is not supported by this package. See the [Python version status table](https://devguide.python.org/versions/).
+- Python 3.11 or newer. GitHub Actions run 49812914793 passed on Python 3.11, 3.12, 3.13, 3.14 and 3.15 (39 tests per version; 36 passed and 3 were skipped, including opt-in live tests and the Python 3.9 import probe). See the [workflow run](https://github.com/lee888012/academic-ai-evidence-auditor/actions/runs/49812914793). Python 3.9 reached end of life on 2025-10-31 and is not supported by this package. See the [Python version status table](https://devguide.python.org/versions/).
 - Git is needed to clone the repository.
 - Network access is needed for live DOI lookups. Simulated tests work offline.
 
