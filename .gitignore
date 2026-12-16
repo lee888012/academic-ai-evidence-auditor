@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Academic AI Evidence Auditor local development
+.python-runtimes/
+.tools/
+.test-artifacts/
+audit-results/
+docs/superpowers/plans/

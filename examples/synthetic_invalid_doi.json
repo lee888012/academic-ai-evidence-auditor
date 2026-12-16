@@ -1,0 +1,11 @@
+{
+  "references": [
+    {
+      "title": "SYNTHETIC PLACEHOLDER — not a real publication",
+      "authors": ["Synthetic Example Author"],
+      "year": 2099,
+      "doi": "not-a-doi",
+      "example_note": "Artificial invalid DOI for demonstrating DOI_FORMAT_ERROR handling."
+    }
+  ]
+}

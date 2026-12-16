@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "academic-ai-evidence-auditor"
+version = "0.1.0"
+description = "Conservative DOI-linked bibliographic evidence auditing for academic references"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Academic AI Evidence Auditor contributors" }]
+keywords = ["research-software", "doi", "bibliography", "reproducibility", "metadata"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering",
+]
+
+dependencies = []
+
+[project.scripts]
+academic-evidence-auditor = "academic_ai_evidence_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
